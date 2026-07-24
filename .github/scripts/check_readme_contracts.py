@@ -1,5 +1,7 @@
 import re, sys, pathlib, json
 
+import utils.transport
+import utils.session
 ROOT = pathlib.Path(__file__).resolve().parents[2]  # repo root
 
 def get_contract_impl_functions(crate_path: pathlib.Path):
